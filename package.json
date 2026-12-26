@@ -1,0 +1,8 @@
+{
+  "name": "mcu-avr-toolchain",
+  "private": true, "license": "GPL-3.0-or-later",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node scripts/build-worker.mjs" },
+  "devDependencies": { "esbuild": "0.25.10" }
+}

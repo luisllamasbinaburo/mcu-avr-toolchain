@@ -1,0 +1,13 @@
+Libraries compiled by the MCU Simulator from the sources in compiler/libraries.
+
+GNU Lesser General Public License, version 2.1 or later (https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html):
+- EEPROM. Copyright (c) 2006 David A. Mellis. New version by Christopher Andrews 2015.
+- SoftwareSerial. By ladyada, Mikal Hart, Paul Stoffregen, Garrett Mace and Brett Hagman.
+- Stepper. By Tom Igoe, Sebastian Gassner, David Mellis, Noah Shibley, Eugene Kozlenko and Ryan Orendorff.
+- LiquidCrystal. Copyright (C) 2006-2008 Hans-Christoph Steiner. Copyright (c) 2010 Arduino LLC.
+
+Written for this simulator: LiquidCrystal_I2C, the limited Adafruit_NeoPixel.h and FastLED.h compatibility headers and avr_eeprom.cpp.
+
+The AVR toolchain includes objects for Wire, SPI, Servo, DHT sensor library,
+Adafruit GFX, Adafruit SSD1306 and Adafruit BusIO. See the toolchain notices above.
+Sources: https://github.com/arduino and https://github.com/adafruit
